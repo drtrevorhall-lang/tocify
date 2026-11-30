@@ -63,6 +63,14 @@ if not MODEL_CHAIN:
     raise SystemExit("MODEL_CHAIN resolved to an empty list. Unset the MODEL_CHAIN "
                      "repository variable to use the built-in defaults.")
 
+# The list above WILL go stale; by 2026-11 every specific model in it had been retired
+# and runs were falling through to openrouter/free, which picks a different model per
+# request. So at run time the pipeline also asks OpenRouter which free, schema-capable
+# text models exist today and tries the best few of those before the auto-router.
+# Order tried: your pinned models -> discovered models -> openrouter/free.
+AUTO_DISCOVER        = _env_str("AUTO_DISCOVER", "1") not in ("0", "false", "False")
+DISCOVER_MAX         = _env_int("DISCOVER_MAX", 4)
+
 MAX_ITEMS_PER_FEED   = _env_int("MAX_ITEMS_PER_FEED", 60)
 # Safety valve only. Many publisher feeds (all the ScienceDirect ones) carry no dates,
 # so their items sort last. When this cap was 600 it cut exactly those feeds, which are
@@ -580,10 +588,90 @@ def make_client():
     return OpenAI(**kw), label
 
 
+def fetch_model_catalog():
+    """OpenRouter's public model list. No API key needed, and not billed."""
+    req = urllib.request.Request(f"{OPENROUTER_BASE}/models", headers={"User-Agent": UA})
+    return json.loads(urllib.request.urlopen(req, timeout=60).read()).get("data", [])
+
+
+# Free entries that are not general text models, or are poor fits for ranking 40
+# abstracts against a rubric.
+_NOT_A_TRIAGE_MODEL = re.compile(
+    r"(guard|safety|moderation|embed|rerank|lyria|audio|tts|whisper|speech)", re.I)
+
+
+def model_size_b(model_id):
+    """Parameter count in billions parsed from the ID, or None.
+
+    "nemotron-3-super-120b-a12b" -> 120 (the a12b active-parameter tag is ignored),
+    "gemma-4-31b-it" -> 31, "lfm-3-1.7b" -> 1.7, "ernie-5.5-flash" -> None.
+    """
+    sizes = re.findall(r"(?<![a-z0-9.])(\d+(?:\.\d+)?)b(?![a-z])", model_id.lower())
+    return max(float(s) for s in sizes) if sizes else None
+
+
+def rank_free_models(catalog, min_context=32000, min_size_b=7.0):
+    """Free, schema-capable, text-out models, best guess first.
+
+    There is no quality score in the catalog, so this ranks by a weak proxy: parameter
+    count parsed from the ID, then context length. Models with no size in their name
+    are treated as mid-sized (15B) rather than dropped, since several strong ones are
+    named that way. Treat the order as a reasonable default, not a benchmark.
+    """
+    rows = []
+    for m in catalog:
+        mid = m.get("id") or ""
+        if not mid or mid.startswith("openrouter/") or _NOT_A_TRIAGE_MODEL.search(mid):
+            continue
+        p = m.get("pricing") or {}
+        try:
+            if any(float(p.get(k, 0) or 0) != 0 for k in ("prompt", "completion")):
+                continue
+        except (TypeError, ValueError):
+            continue
+        params = m.get("supported_parameters") or []
+        if "structured_outputs" not in params and "response_format" not in params:
+            continue
+        outs = (m.get("architecture") or {}).get("output_modalities") or ["text"]
+        if outs != ["text"]:
+            continue
+        ctx = int(m.get("context_length") or 0)
+        if ctx < min_context:
+            continue
+        size = model_size_b(mid)
+        if size is not None and size < min_size_b:
+            continue
+        rows.append((-(size if size is not None else 15.0), -ctx, mid))
+    return [mid for *_k, mid in sorted(rows)]
+
+
+def discover_free_models():
+    if not AUTO_DISCOVER:
+        return []
+    try:
+        return rank_free_models(fetch_model_catalog())
+    except Exception as e:
+        print(f"  (model discovery skipped: {type(e).__name__}: {str(e)[:60]})")
+        return []
+
+
+_candidates = None
+
+def candidate_models():
+    """Pinned models first, then today's discovered free models, auto-router last."""
+    global _candidates
+    if _candidates is None:
+        routers = [m for m in MODEL_CHAIN if m.startswith("openrouter/")]
+        pinned = [m for m in MODEL_CHAIN if not m.startswith("openrouter/")]
+        found = [m for m in discover_free_models() if m not in pinned][:DISCOVER_MAX]
+        _candidates = pinned + found + routers
+        print(f"  Model candidates: {', '.join(_candidates)}")
+    return _candidates
+
+
 def list_free_models():
     """Print OpenRouter models that cost nothing and support structured outputs."""
-    req = urllib.request.Request(f"{OPENROUTER_BASE}/models", headers={"User-Agent": UA})
-    data = json.loads(urllib.request.urlopen(req, timeout=60).read())
+    data = {"data": fetch_model_catalog()}
     rows = []
     for m in data.get("data", []):
         p = m.get("pricing", {}) or {}
@@ -598,7 +686,9 @@ def list_free_models():
     for mid, so, ctx in rows:
         print(f"{mid:<52}{'yes' if so else 'no':<13}{ctx:,}")
     print(f"\n{len(rows)} free models; {sum(1 for r in rows if r[1])} support structured outputs.")
-    print("Set MODEL_CHAIN (comma-separated) to override the default chain.")
+    picks = rank_free_models(data["data"])[:DISCOVER_MAX]
+    print(f"Auto-discovery would currently try: {', '.join(picks) or '(none)'}")
+    print("Set MODEL_CHAIN (comma-separated) to pin specific models ahead of those.")
 
 
 class ModelUnavailable(RuntimeError):
@@ -631,26 +721,38 @@ def extract_json(text):
 
 
 def normalize_result(obj):
-    """Coerce whatever the model returned into {"ranked": [...]}.
+    """Coerce whatever the model returned into {"ranked": [dict, ...]}.
 
-    In plain-JSON mode (no strict schema) models frequently return a bare array, or
-    wrap the array under a key of their own choosing. Without this, triage() calls
-    .get() on a list and the whole run dies with an AttributeError.
+    Without strict schema mode, models return a bare array, wrap the array under a key
+    of their own choosing, or return one object. The 2026-11-23 run died here: the
+    model returned a bare array and triage() called .get() on a list. Any shape that
+    cannot be coerced raises ValueError, so triage_batch moves on to the next model
+    instead of the run crashing.
     """
+    lst = None
     if isinstance(obj, list):
-        return {"ranked": obj}
-    if isinstance(obj, dict):
+        lst = obj
+    elif isinstance(obj, dict):
         if isinstance(obj.get("ranked"), list):
-            return {"ranked": obj["ranked"]}
-        for k in ("items", "results", "data", "articles", "output", "papers"):
-            if isinstance(obj.get(k), list):
-                return {"ranked": obj[k]}
-        if {"id", "section", "score"} <= set(obj):
-            return {"ranked": [obj]}          # single item returned bare
-        lists = [v for v in obj.values() if isinstance(v, list)]
-        if len(lists) == 1:
-            return {"ranked": lists[0]}
-    raise ValueError(f"unexpected JSON shape from model: {type(obj).__name__}")
+            lst = obj["ranked"]
+        else:
+            for k in ("items", "results", "data", "articles", "output", "papers"):
+                if isinstance(obj.get(k), list):
+                    lst = obj[k]
+                    break
+            else:
+                if {"id", "score"} <= set(obj):
+                    lst = [obj]                      # a single item, unwrapped
+                else:
+                    lists = [v for v in obj.values() if isinstance(v, list)]
+                    if len(lists) == 1:
+                        lst = lists[0]
+    if lst is None:
+        raise ValueError(f"unexpected JSON shape from model: {type(obj).__name__}")
+    rows = [r for r in lst if isinstance(r, dict)]
+    if lst and not rows:
+        raise ValueError("model returned a list with no objects in it")
+    return {"ranked": rows}
 
 
 def call_model(client, model, prompt, use_schema=True):
@@ -687,13 +789,19 @@ _working = {"model": None, "schema": None}
 
 
 def triage_batch(client, prompt):
-    """Try each model in the chain. For each, try schema mode then plain-JSON mode."""
+    """Try every candidate in strict-schema mode first, then every one in plain-JSON mode.
+
+    Schema mode is preferred across ALL candidates before any plain-JSON attempt,
+    because strict schema is what keeps the output shape reliable. The last model that
+    worked is tried first, so batches after the first usually cost one request.
+    """
+    models = candidate_models()
     plan = []
     if _working["model"]:
         plan.append((_working["model"], _working["schema"]))
-    for model in MODEL_CHAIN:
-        for use_schema in (True, False):
-            if (model, use_schema) != (_working["model"], _working["schema"]):
+    for use_schema in (True, False):
+        for model in models:
+            if (model, use_schema) not in plan:
                 plan.append((model, use_schema))
 
     last = None
