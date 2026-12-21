@@ -1,115 +1,173 @@
-# Weekly ToC Digest, week of 2026-12-15
+# Weekly ToC Digest, week of 2026-12-21
 
 New papers on Pediatric neurotrauma & concussion, neurocritical & hospital care outcomes, and neuropsychological assessment & methods, scanned automatically each Monday and ranked against the [interests](interests.html) that drive this digest. Scores are a language model's judgement from the title and abstract only,  so read them as triage and not as appraisal. 
 
-> 1 of 7 triage batches failed, so about 40 items went unscored this week.
+> 2 of 7 triage batches failed, so about 80 items went unscored this week.
 
 | Section | Kept | Threshold |
 |---|---:|---:|
-| Pediatric neurotrauma & concussion | 2 | ≥ 0.55 |
+| Pediatric neurotrauma & concussion | 7 | ≥ 0.55 |
 | Neurocritical & hospital care outcomes | 5 | ≥ 0.58 |
-| Neuropsychological assessment & methods | 12 | ≥ 0.58 |
-| Adjacent developmental neuroscience | 3 | ≥ 0.65 |
+| Neuropsychological assessment & methods | 4 | ≥ 0.58 |
+| Adjacent developmental neuroscience | 2 | ≥ 0.65 |
 
-*22 kept from 280 scored, out of 666 gathered across 18 journal feeds and 7 PubMed queries in the last 7 days. Spanning 19 sources; 17 of 22 include an abstract.*
+*18 kept from 280 scored, out of 650 gathered across 18 journal feeds and 7 PubMed queries in the last 7 days. Spanning 14 sources; 13 of 18 include an abstract.*
 
 ---
 
 ## Pediatric neurotrauma & concussion
 
-### [Digital rhythm-based home intervention after acquired brain injury: A randomized controlled trial](https://www.medrxiv.org/content/10.64898/2026.12.11.26370232v1?rss=1)
+### [Acute administration of oxytocin in the functional recovery of neurocognitive and social deficits following juvenile frontal traumatic brain injury.](https://pubmed.ncbi.nlm.nih.gov/43221656/)
 
-*medRxiv Neurology* · **0.68** · 2026-12-13
+*Brain Inj (PubMed)* · **0.55** · 2026-12-21
 
-`acquired brain injury` `rehabilitation` `executive function` `RCT` `home intervention`
+`oxytocin` `juvenile TBI` `neurocognitive` `intervention`
 
-Randomized waitlist-controlled trial of a digital rhythm-based home intervention in 66 individuals with chronic acquired brain injury, measuring rhythmic abilities and executive functions and testing moderators.
-
-<details><summary>Abstract snippet</summary>
-
-Music-and rhythm-based interventions show promise for neuropsychological rehabilitation, but evidence for robust cognitive benefits in people with acquired brain injury remains limited. Here we investigate the effects of a digital rhythm-based home intervention on rhythmic abilities and executive functions. Beyond feasibility and efficacy, we additionally target potential moderators of intervention success. In this randomized waitlist-controlled trial, 66 individuals with chronic acquired brain…
-
-</details>
-
-### [Hospital-treated pediatric trauma in Saudi Arabia: a systematic review with limited prehospital-linked evidence on injury mechanisms, anatomical patterns, severity, and clinical outcomes.](https://pubmed.ncbi.nlm.nih.gov/43150028/)
-
-*BMC Pediatr (PubMed)* · **0.57** · 2026-09-17
-
-`pediatric trauma` `systematic review` `severity` `clinical outcomes`
-
-Systematic review of hospital-treated pediatric trauma in Saudi Arabia synthesizing injury mechanisms, anatomical patterns, severity, and clinical outcomes across emergency departments, trauma registries, intensive care, and burn services. Prehospital-linked evidence is described as limited, with no specific cognitive outcomes stated in the summary.
+Study of juvenile TBI examining oxytocin effects on executive function and social behavior, but acute intervention without longitudinal neurocognitive follow‑up.
 
 <details><summary>Abstract snippet</summary>
 
-BACKGROUND: Pediatric trauma is a major source of preventable morbidity, mortality, disability, and long-term health loss. Saudi evidence is distributed across emergency departments, trauma registries, intensive care, burn services, anatomical specialty cohorts, and emergency medical services. This review primarily synthesized hospital-treated pediatric trauma evidence and separately characterized the much smaller prehospital-linked evidence stream. METHODS: The review followed Preferred…
+INTRODUCTION: Juvenile traumatic brain injury (jTBI) is one of the leading causes of death and disability in children. The prefrontal cortex (PFC) is most susceptible to injury, which leads to deficits in executive function, social behaviors, and cognitive flexibility. Prior research has shown a significant role of the oxytocin (OXT) system in the modulation of social behaviors and that intranasal OXT (IN-OXT) is potentially neuroprotective. Therefore, we believe IN-OXT could improve functional…
 
 </details>
+
+### [Longitudinal evidence for enduring neurobehavioral, functional, and neuropsychological sequelae following peritraumatic mild traumatic brain injury.](https://pubmed.ncbi.nlm.nih.gov/43202836/)
+
+*Clin Neuropsychol (PubMed)* · **0.55** · 2026-12-17
+
+`longitudinal` `mTBI` `neurobehavioral` `follow-up` `adult`
+
+Longitudinal cohort tracking neurobehavioral, functional, and neuropsychological sequelae from 1 to 10 years after peritraumatic mild TBI, with focus on persistent symptoms.
+
+<details><summary>Abstract snippet</summary>
+
+Objective: Recovery following mild traumatic brain injury (mTBI) is typically rapid. For reasons not well understood, some individuals experience persistent psychological, cognitive, functional, and other symptoms. One recent explanation involves the context in which the injuries occur. Specifically, mTBIs sustained during a psychologically traumatic experience (i.e. in a peritraumatic context) may account for protracted symptom elevation beyond that attributable to mTBI or traumatic stress…
+
+</details>
+
+### [Initial Restrictive Versus Liberal Oxygen for Traumatic Brain Injury: A Follow-Up Study of the TRAUMOX2 Randomized Trial.](https://pubmed.ncbi.nlm.nih.gov/43200554/)
+
+*J Neurotrauma (PubMed)* · **0.55** · 2026-12-16
+
+`oxygen` `TBI` `functional outcome` `randomized trial`
+
+Follow‑up of a randomized trial comparing restrictive and liberal oxygen strategies in adult TBI patients, assessing functional outcomes at 12 months.
+
+<details><summary>Abstract snippet</summary>
+
+Hyperoxia in the initial phase of trauma has been associated with harm in patients with traumatic brain injury (TBI), but relevant large, randomized trials are lacking. This study aimed to determine whether patients with TBI treated with a restrictive compared with a liberal oxygen strategy had better functional outcomes 12 months after TBI. This preplanned follow-up study of the TRAUMOX2 randomized clinical trial included adult patients with TBI from Denmark, the Netherlands, and Switzerland…
+
+</details>
+
+### [Risk factors for unfavorable short-term outcomes in pediatric traumatic brain injury and development of a clinical prediction model: a single-center study in Southwest China.](https://pubmed.ncbi.nlm.nih.gov/43195083/)
+
+*Front Public Health (PubMed)* · **0.55** · 2026-12-01
+
+`pediatric TBI` `risk factors` `short-term` `prediction model`
+
+Retrospective analysis of 520 pediatric TBI admissions (2020‑2024) to identify predictors of unfavorable short‑term outcomes at discharge.
+
+<details><summary>Abstract snippet</summary>
+
+BACKGROUND: Pediatric traumatic brain injury (TBI) poses an immediate life-threatening risk and is frequently associated with varying degrees of cognitive, behavioral, and psychosocial sequelae. This study aimed to identify risk factors for unfavorable short-term outcomes at discharge in pediatric TBI and to develop a clinical prediction model. METHODS: The clinical data of 520 pediatric TBI patients admitted between 2020 and 2024 were retrospectively analyzed. Based on their status at…
+
+</details>
+
+### [When symptoms fade but smell doesn’t recover: olfactory dysfunction following pediatric mild traumatic brain injury](https://www.sciencedirect.com/science/article/pii/S0887899426003917?dgcid=rss_sd_all)
+
+*Pediatric Neurology* · **0.55**
+
+`olfactory` `pediatric TBI` `sensory` `neurocognitive`
+
+Examination of olfactory dysfunction persisting after pediatric mild traumatic brain injury, a sensory neurocognitive symptom.
+
+### [The Development of Epileptic Spasms After Abusive Head Trauma: A Retrospective Review](https://www.sciencedirect.com/science/article/pii/S0887899426003589?dgcid=rss_sd_all)
+
+*Pediatric Neurology / PubMed / PubMed* · **0.55** · 2026-11-22
+
+`abusive head trauma` `infantile spasms` `epilepsy` `pediatrics`
+
+Retrospective review of infantile epileptic spasms occurring after abusive head trauma in infants, linking injury patterns to seizure development.
+
+<details><summary>Abstract snippet</summary>
+
+BACKGROUND: Infantile epileptic spasms (ESs) syndrome is a form of epilepsy that occurs most often during the first year of life. In our institutional experience, a proportion of children with abusive head trauma (AHT) develop ESs. However, this correlation has not been previously studied and/or reported in larger numbers. Our hypothesis is that AHT increases the risk for development of ESs and certain injury patterns may be predictive of the development of ES. METHODS: We conducted a…
+
+</details>
+
+### [Implementation Determinants and Strategy Selection for Guideline-Recommended Cognitive Rehabilitation in the VHA Polytrauma/TBI System of Care](https://www.sciencedirect.com/science/article/pii/S0003999326008476?dgcid=rss_sd_all)
+
+*Arch Phys Med Rehabil* · **0.55**
+
+`cognitive rehabilitation` `TBI` `implementation` `VHA`
+
+Examines implementation determinants and strategy selection for guideline‑recommended cognitive rehabilitation in the VHA polytrauma/TBI system of care.
 
 ---
 
 ## Neurocritical & hospital care outcomes
 
-### [Executive functions and brain connectivity in adolescents with neonatal hypoxic-ischemic encephalopathy treated with therapeutic hypothermia](https://www.sciencedirect.com/science/article/pii/S1878929326001957?dgcid=rss_sd_all)
+### [Intermittent Hypoxia and Hyperoxia in Preterm Infants: A Ten-Year Single-Centre Cohort Study](https://www.medrxiv.org/content/10.64898/2026.12.17.26370807v1?rss=1)
 
-*Developmental Cognitive Neuroscience* · **0.87**
+*medRxiv Pediatrics* · **0.88** · 2026-12-21
 
-`HIE` `executive function` `adolescents` `hypothermia` `connectivity`
+`intermittent hypoxia` `preterm infants` `longitudinal` `PICU`
 
-Executive functions and brain connectivity in adolescents with neonatal hypoxic-ischemic encephalopathy treated with therapeutic hypothermia.
-
-### [High-Risk Infant Follow-Up After Neonatal Intensive Care in the US: Need for National Standards.](https://pubmed.ncbi.nlm.nih.gov/43154299/)
-
-*Pediatrics (PubMed)* · **0.80** · 2026-12-09
-
-`NICU follow-up` `prematurity` `neonatal encephalopathy` `standards`
-
-Survivors of neonatal intensive care after prematurity as early as 22 weeks, congenital malformations, genetic syndromes, neonatal encephalopathy, and other brain injury are described as high risk for a broad spectrum of impairments, with a call for national follow-up standards.
+Ten‑year single‑centre cohort of 1,803 preterm infants analysing intermittent hypoxia episodes and associated outcomes.
 
 <details><summary>Abstract snippet</summary>
 
-Advances in neonatal intensive care have resulted in unprecedented survival of infants with critical illness resulting from prematurity as early as 22 weeks' gestation and birth weights less than 500 g, congenital malformations including those requiring surgical repair or intervention, genetic syndromes, and prenatal and postnatal substance and infection exposures, as well as neonatal encephalopathy and other types of brain injury. Infant survivors are at high risk for a broad spectrum of…
+Background: Preterm infants frequently exhibit intermittent hypoxia (IH) in the first weeks of life. Previous studies have used variable thresholds, involved small samples with limited recording time, and mostly reported only episode frequency, not depth, duration or burden. Methods: Infants born 95% for [≥] 10 seconds) was extracted similarly. Episode data were linked to patient data and analysed using mixed-effects models. Results: 1,803 infants had 614,872 IH episodes. Median duration was 21…
 
 </details>
 
-### [Psychiatric symptoms and inflammation in multisystem inflammatory syndrome in children.](https://pubmed.ncbi.nlm.nih.gov/43164177/)
+### [Long-term follow-up of cognitive, emotional and behavioral functioning and health-related quality of life after Prolonged Disorders of Consciousness: a prospective cohort study](https://www.sciencedirect.com/science/article/pii/S0003999326010191?dgcid=rss_sd_all)
 
-*Ideggyogy Sz (PubMed)* · **0.65** · 2026-11-01
+*Arch Phys Med Rehabil* · **0.88**
 
-`MIS-C` `psychiatric` `inflammation` `prospective cohort` `pediatric` `critical illness`
+`prolonged disorders of consciousness` `longitudinal` `cognitive` `HRQoL` `behavioral`
 
-Prospective observational cohort of children with MIS-C examining psychiatric symptoms and association with inflammatory markers, relevant to mental health morbidity after critical illness.
+Prospective cohort study with long‑term follow‑up of cognitive, emotional, behavioral functioning and HRQoL after prolonged disorders of consciousness.
 
 <details><summary>Abstract snippet</summary>
 
-BACKGROUND AND PURPOSE: Multisystem inflammatory syndrome in children (MIS-C) emerged as a severe post-infectious complication following COVID-19, characterised by hyperinflammation affecting multiple organs. Although the acute clinical presentation has been widely studied, less is known about its potential short and long-term psychiatric consequences. This prospective observational cohort study aimed to investigate psychiatric outcomes and their potential association with inflammatory markers…
+Danielle MF Driessen, Cecile MA Utens, Gerard M Ribbers, Liselotte WZ de Boer-Schellekens, Willemijn S van Erp, Majanka H Heijenbrok-Kal
 
 </details>
 
-### [Association of parental adverse childhood experiences and parent and infant outcomes in the neonatal intensive care unit: a scoping review.](https://pubmed.ncbi.nlm.nih.gov/43180961/)
+### [Intranasal dexmedetomidine sedation in pediatric electroencephalography: dose optimization, safety, and EEG characteristics](https://www.sciencedirect.com/science/article/pii/S105913112600316X?dgcid=rss_sd_all)
 
-*J Pediatr Psychol (PubMed)* · **0.62** · 2026-12-13
+*Seizure* · **0.80**
 
-`NICU families` `parental ACEs` `family functioning` `scoping review`
+`dexmedetomidine` `pediatric EEG` `sedation` `safety`
 
-Scoping review of parental adverse childhood experiences and parent and infant outcomes in the neonatal intensive care unit, examining layered biopsychosocial risk and pathways for NICU families.
+Optimizes intranasal dexmedetomidine dosing for pediatric EEG, assessing safety and EEG characteristics during sedation.
+
+### [Analysis of the time threshold for seizure termination hazard in pediatric intensive care unit patients based on continuous electroencephalography](https://www.sciencedirect.com/science/article/pii/S1059131126003705?dgcid=rss_sd_all)
+
+*Seizure / PubMed* · **0.65** · 2026-12-16
+
+`EEG` `PICU` `seizure` `termination hazard` `pediatric`
+
+Retrospective study of continuous EEG in PICU patients (2023‑2025) characterizing seizure duration distributions and termination hazard.
 
 <details><summary>Abstract snippet</summary>
 
-OBJECTIVE: Parental history of adverse childhood experiences (ACEs) and neonatal intensive care unit (NICU) hospitalization each increase the risk of adverse biopsychosocial outcomes for infants. Although recognition of the layered risk among NICU families with a history of ACEs is increasing, little is known about the pathways by which parental ACEs impact parent and infant outcomes in the context of the NICU. This scoping review explores the outcomes associated with parental ACEs for NICU…
+PURPOSE: To characterize the duration distribution and dynamic termination hazard of electrographic seizures (ESz) and electroclinical seizures (ECSz) in PICU patients. METHODS: Continuous electroencephalography (CEEG) data were retrospectively collected from January 2023 to September 2025. Recordings with clearly identifiable seizure onset and termination were included. Duration distributions were fitted, and termination hazard was estimated via intensity function λ(t). The peak λ(t) was…
 
 </details>
 
-### [Retrospective Review of Common Psychosocial Themes in Patients Requiring ECMO.](https://pubmed.ncbi.nlm.nih.gov/43181043/)
+### [Endothelial Glycocalyx Degradation and Inflammation in Children With Congenital Heart Disease Undergoing Cardiac Surgery.](https://pubmed.ncbi.nlm.nih.gov/43197660/)
 
-*J Intensive Care Med (PubMed)* · **0.60** · 2026-12-13
+*Crit Care Explor (PubMed)* · **0.60** · 2026-12-17
 
-`ECMO` `psychosocial` `family` `psychiatric comorbidity`
+`endothelial glycocalyx` `congenital heart disease` `cardiac surgery` `inflammation`
 
-Single-center retrospective review of psychosocial themes during hospitalization among ECMO patients and families, motivated by frequent psychiatric comorbidities in survivors and understudied behavioral health interventions.
+Characterizes endothelial glycocalyx injury and endothelin‑1 release in children undergoing congenital heart disease surgery with cardiopulmonary bypass.
 
 <details><summary>Abstract snippet</summary>
 
-BackgroundAdvances in extracorporeal membrane oxygenation (ECMO) have improved survival in critically ill patients; however, survivors frequently experience psychiatric comorbidities. Behavioral health interventions in this population remain understudied, likely reflecting a lack of data on modifiable psychosocial risk factors. This study aimed to identify common psychosocial themes arising during hospitalization among ECMO patients and their families.MethodsA single-center retrospective review…
+IMPORTANCE: Endothelial glycocalyx injury may contribute to postoperative morbidity after pediatric cardiac surgery with cardiopulmonary bypass (CPB), but its relationship with endothelin-1 (ET-1), inflammation, and cyanotic physiology remains unclear. OBJECTIVES: To characterize perioperative endothelial glycocalyx injury and ET-1 release in children undergoing congenital heart disease (CHD) surgery with CPB and explore their associations with cyanotic status and postoperative outcomes.…
 
 </details>
 
@@ -117,165 +175,53 @@ BackgroundAdvances in extracorporeal membrane oxygenation (ECMO) have improved s
 
 ## Neuropsychological assessment & methods
 
-### [Psychometric properties of the child PTSD symptom scale for DSM-5 interview and self-report forms: validation in a clinical sample.](https://pubmed.ncbi.nlm.nih.gov/43153275/)
+### [Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania](https://www.nature.com/articles/s41562-026-02581-7)
 
-*Eur J Psychotraumatol (PubMed)* · **0.78** · 2026-12-08
+*Nature Human Behaviour* · **0.80** · 2026-12-21
 
-`PTSD` `pediatric assessment` `validation` `Turkish` `clinical sample`
+`brain charts` `neurodevelopment` `Chinese participants` `normative`
 
-Turkish CPSS-5 interview and self-report forms for DSM-5 PTSD evaluated for psychometric properties in a clinical sample of trauma-exposed children and adolescents.
+Presents lifespan neurodevelopmental brain charts based on structural MRI from 43,037 Chinese participants.
 
 <details><summary>Abstract snippet</summary>
 
-Background: Post-traumatic stress disorder (PTSD) affects a substantial proportion of trauma-exposed children and adolescents, yet validated DSM-5 PTSD assessment tools for Turkish-speaking youth remain limited, particularly measures offering both clinician-administered and self-report formats.Objective: This study aimed to evaluate the psychometric properties of the Turkish versions of the Child PTSD Symptom Scale for DSM-5 (CPSS-5) interview (CPSS-5-I) and self-report (CPSS-5-SR) forms in a…
+Nature Human Behaviour, Published online: 21 December 2026; doi:10.1038/s41562-026-02581-7 Sun et al. present a lifespan chart of neurodevelopmental trajectories based on structural neuroimaging data from 43,037 Chinese participants.
 
 </details>
 
-### [Comparison of the psychometric properties of the Afaan Oromo versions of the EQ-5D-Y-3L and EQ-5D-Y-5L in Ethiopia.](https://pubmed.ncbi.nlm.nih.gov/43150339/)
+### [Multidomain evaluation of the validity of the EDSS in children with multiple sclerosis and related disorders](https://www.sciencedirect.com/science/article/pii/S1090379826001364?dgcid=rss_sd_all)
 
-*Health Qual Life Outcomes (PubMed)* · **0.76** · 2026-09-16
+*Eur J Paediatric Neurology* · **0.65**
 
-`HRQoL` `EQ-5D-Y` `pediatric` `validation` `language adaptation`
+`EDSS` `multiple sclerosis` `validity` `children`
 
-Afaan Oromo EQ-5D-Y-3L and EQ-5D-Y-5L compared psychometrically in Ethiopian children and adolescents with and without health conditions using self-completed versions in random order.
+Validity study of the Expanded Disability Status Scale in children with multiple sclerosis and related disorders.
+
+### [Psychological characteristics and treatment-related outcomes in adolescents with epilepsy: an exploratory cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43185659/)
+
+*Child Neuropsychol (PubMed)* · **0.65** · 2026-12-14
+
+`adolescents` `epilepsy` `psychological characteristics` `quality of life`
+
+Exploratory cross‑sectional study of psychological traits, anxiety, depression, adherence, and QoL in 140 adolescents with epilepsy.
 
 <details><summary>Abstract snippet</summary>
 
-BACKGROUND: The psychometric properties of the EQ-5D-Y-3L (Y-3L) and EQ-5D-Y-5L (Y-5L) have been compared across several countries; however, no evidence is available for the Afaan Oromo versions in Ethiopia. This study aimed to compare the psychometric properties of the Afaan Oromo versions of the Y-3L and Y-5L among Ethiopian children and adolescents with and without health conditions. METHODS: The self-completed versions of the Y-3L and Y-5L were administered in a random order on two…
+Adolescence is a critical period in epilepsy management during which psychosocial factors may influence medication adherence and health-related quality of life (QoL). This exploratory cross-sectional study evaluated relationships between personality traits, anxiety and depressive symptoms, medication adherence, and QoL in 140 adolescents aged 12-18 years followed at a tertiary pediatric neurology clinic. Medication adherence was assessed using a 6-item scale adapted from the Morisky Medication…
 
 </details>
 
-### [Addressing the limitations of the African neuropsychological battery.](https://pubmed.ncbi.nlm.nih.gov/43162028/)
+### [Predictive accuracy and clinical utility of the Moss Attention Rating Scale for discharge destination in patients with acute stroke.](https://pubmed.ncbi.nlm.nih.gov/43196138/)
 
-*J Int Neuropsychol Soc (PubMed)* · **0.72** · 2026-12-10
+*J Int Neuropsychol Soc (PubMed)* · **0.60** · 2026-12-16
 
-`neuropsychological battery` `cultural adaptation` `working memory` `reliability`
+`attention rating scale` `stroke` `discharge destination` `predictive accuracy` `assessment`
 
-African neuropsychological battery revisions targeting African Proverb Test inter-rater reliability with detailed scoring examples, a preliminary APT-Short Version, and a new African Market Test for working memory.
-
-<details><summary>Abstract snippet</summary>
-
-OBJECTIVES: To address limitations of the African neuropsychology battery (ANB), the current study sought to improve the inter-rater reliability of the African Proverb Test (APT) as a culturally relevant measure of abstract reasoning, develop a preliminary APT-Short Version (APT-SV), and introduce the African Market Test (AMT) as a culturally relevant, preliminary measure of working memory. METHODS: Study 1 examined whether adding detailed scoring examples improved agreement among raters…
-
-</details>
-
-### [Development and Validation of the Children's Occupational Participation Assessment Scale-Parent Version (COPAS-P): A Culturally Relevant Tool for Thai Children.](https://pubmed.ncbi.nlm.nih.gov/43152323/)
-
-*Occup Ther Int (PubMed)* · **0.70** · 2026-01-01
-
-`participation` `functional outcome` `pediatric rehabilitation` `validation` `Thai`
-
-Thai COPAS-P development and psychometric evaluation as a culturally relevant, multidimensional parent-version participation assessment for children in pediatric rehabilitation.
+Prospective single-center longitudinal study of 107 acute stroke patients in Japan testing whether early Moss Attention Rating Scale scores independently predict discharge destination and comparing MARS feasibility with performance-based attention tests. Adult stroke sample limits pediatric transfer, but the rating-scale-versus-performance-test comparison is assessment-relevant.
 
 <details><summary>Abstract snippet</summary>
 
-INTRODUCTION: Child participation is multidimensional, shaped by personal and environmental factors, and a core pediatric rehabilitation outcome requiring assessment for goal-setting, intervention planning, and monitoring treatment. In Thailand, there was no validated, comprehensive participation assessment that incorporates culturally relevant activities with multidimensional scoring. Therefore, this study is aimed at developing and psychometrically evaluating the Thai Children's Occupational…
-
-</details>
-
-### [Clinical meaning of significant intraindividual asymmetries in material-specific memory performance within the unimpaired range in 432 people with epilepsy](https://www.sciencedirect.com/science/article/pii/S1059131126003122?dgcid=rss_sd_all)
-
-*Seizure* · **0.70**
-
-`material-specific memory` `intraindividual asymmetries` `epilepsy` `neuropsychological assessment` `memory performance`
-
-Study of significant intraindividual asymmetries in material-specific memory performance within the unimpaired range in 432 people with epilepsy, addressing neuropsychological assessment of memory; methodologically relevant to neuropsychological measurement but sample age unspecified.
-
-### [Developmental Patterns of Growth in Executive Functions from Childhood to Adolescence: Associations with Child Sex and Family Socioeconomic Status.](https://pubmed.ncbi.nlm.nih.gov/43162120/)
-
-*Dev Neuropsychol (PubMed)* · **0.69** · 2026-12-09
-
-`executive function` `longitudinal` `children` `developmental trajectories`
-
-Longitudinal multilevel growth modeling of five executive function indices from ages 8 to 14 years in 199 children, with child sex and family socioeconomic status examined as trajectory predictors.
-
-<details><summary>Abstract snippet</summary>
-
-This longitudinal study examined developmental trajectories of performance on tasks indexing specific executive functions (EF) components from ages 8 to 14 years in 199 children. Multilevel growth models revealed heterogeneous improvements in performance, with three distinct developmental patterns across five EF indices. Child sex, though not family socioeconomic status, partially explained individual differences in trajectories. These findings highlight the heterogeneous nature of EF…
-
-</details>
-
-### [Validity and Reliability of the Turkish Version of the Child Adjustment and Parent Efficacy Scale (CAPES) in Community and Clinical Samples.](https://pubmed.ncbi.nlm.nih.gov/43170461/)
-
-*Turk Psikiyatri Derg (PubMed)* · **0.66** · 2026-01-01
-
-`parent report` `child adjustment` `parent efficacy` `validation` `Turkish`
-
-Turkish CAPES validation in 403 parents of children aged 2-12 years, including 201 parents in a clinical sample, jointly assessing child emotional and behavioural adjustment and parent self-efficacy by parent report.
-
-<details><summary>Abstract snippet</summary>
-
-OBJECTIVE: The Child Adjustment and Parent Efficacy Scale (CAPES) is a brief parent-report measure that jointly assesses children’s emotional and behavioural adjustment and parents’ self-efficacy in managing specific child problem behaviours. This study aimed to evaluate the validity and reliability of the Turkish version of the CAPES (CAPES-TR). METHOD: The study was conducted with 403 parents of children aged 2–12 years. The clinical sample comprised 201 parents of children who were newly…
-
-</details>
-
-### [Persistent but not permanent: Temporal stability of symptom validity findings in veterans.](https://pubmed.ncbi.nlm.nih.gov/43186105/)
-
-*Clin Neuropsychol (PubMed)* · **0.65** · 2026-12-14
-
-`symptom validity` `temporal stability` `repeat evaluation` `veterans`
-
-Temporal stability of continuous symptom validity scores and persistence of positive findings examined in 139 veterans completing up to four visits, including MMPI-2-RF measures.
-
-<details><summary>Abstract snippet</summary>
-
-Objective: Symptom validity tests (SVTs) are important components of neuropsychological evaluation, but little is known about their stability across longer intervals expected in repeat evaluations. This study examined the temporal stability of continuous scores and the persistence of positive SVT findings. Methods: Participants were 139 veterans who completed up to four study visits. Measures included the Minnesota Multiphasic Personality Inventory-2-Restructured Form (MMPI-2-RF),…
-
-</details>
-
-### [Psychometric validation of the emotional verbal learning test, German version (EVLT-G), in non-clinical and clinical samples.](https://pubmed.ncbi.nlm.nih.gov/43183072/)
-
-*J Clin Exp Neuropsychol (PubMed)* · **0.63** · 2026-12-14
-
-`verbal learning` `memory` `validation` `German version`
-
-German EVLT-G translation and psychometric evaluation across three studies in healthy and clinical samples for verbal learning and memory with emotionally valenced word material.
-
-<details><summary>Abstract snippet</summary>
-
-OBJECTIVE: The Emotional Verbal Learning Test (EVLT) assesses verbal learning and memory using emotionally valenced word material. This study aimed at providing a German version of the EVLT (EVLT-G) and to evaluate its emotional validity, psychometric properties, and clinical applicability. METHOD: Across three studies, the EVLT-G was examined in healthy and clinical samples. Study 1 focused on the translation and emotional validation of the word material. Study 2 evaluated internal…
-
-</details>
-
-### [Exploring heart rate variability as a complementary measure in the clinical assessment of Executive Functions in school-aged children.](https://pubmed.ncbi.nlm.nih.gov/43155879/)
-
-*Appl Neuropsychol Child (PubMed)* · **0.61** · 2026-12-08
-
-`executive function` `HRV` `school-aged children` `exploratory`
-
-Exploratory, hypothesis-generating examination of heart rate variability as a complementary autonomic measure alongside established neuropsychological executive function assessment in 34 school-aged children.
-
-<details><summary>Abstract snippet</summary>
-
-Clinical assessment of executive functions (EFs) is challenging due to their multidimensional nature and limitations of current methods. Heart rate variability (HRV) provides an index of autonomic regulation, but its relationship with EFs in children remains insufficiently understood. This exploratory, hypothesis-generating study examined whether HRV may provide complementary information to established neuropsychological EF assessment methods. Participants were 34 children with clinically…
-
-</details>
-
-### [Neuropsychological profiles of intellectually gifted children with ADHD: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43168507/)
-
-*J Int Neuropsychol Soc (PubMed)* · **0.60** · 2026-12-11
-
-`ADHD` `gifted children` `neuropsychological profiles` `systematic review`
-
-PRISMA 2020 systematic review synthesizing neuropsychological profiles of intellectually gifted children with ADHD and testing whether high intellectual ability compensates for ADHD-related deficits.
-
-<details><summary>Abstract snippet</summary>
-
-OBJECTIVE: Intellectual giftedness (IG) and attention-deficit/hyperactivity disorder (ADHD) frequently co-occur, yet how they interact cognitively remains poorly characterized. This systematic review synthesized evidence on the neuropsychological profiles of IG children with ADHD (IG-ADHD) and examined whether it supports the hypothesis that high intellectual ability compensates for ADHD-related deficits. METHOD: Following PRISMA 2020 guidelines, a systematic search identified peer-reviewed…
-
-</details>
-
-### [The impact of childhood reading difficulties on adult phonemic fluency: A 35-year longitudinal study.](https://pubmed.ncbi.nlm.nih.gov/43185441/)
-
-*Neuropsychology (PubMed)* · **0.58** · 2026-12-14
-
-`phonemic fluency` `longitudinal` `reading difficulties` `adult outcome`
-
-35-year longitudinal New England Family Study follow-up of 515 adults, with reading difficulties defined at age 7 by WRAT Reading, examining phonemic fluency mechanisms in RD versus non-RD groups.
-
-<details><summary>Abstract snippet</summary>
-
-OBJECTIVE: This study examined the neuropsychological mechanisms underlying phonemic fluency performance in adults with and without a history of childhood reading difficulties (RD), including whether cognitive strategies supporting fluency performance differ by RD status. METHOD: Participants were 515 adults (RD: n = 131; non-RD: n = 384) from the New England Family Study, a 35-year longitudinal prenatal cohort. RD status was determined at age 7 using Wide Range Achievement Test Reading and…
+OBJECTIVES: To determine whether early Moss Attention Rating Scale (MARS) scores independently predict discharge destination in patients with acute stroke, to evaluate the discriminative accuracy of MARS for predicting home discharge, and to compare its feasibility with that of performance-based attention tests. METHODS: This prospective, single-center, longitudinal study was conducted at an acute care hospital in Japan. Participants were patients admitted for stroke treatment (n = 107) between…
 
 </details>
 
@@ -283,28 +229,26 @@ OBJECTIVE: This study examined the neuropsychological mechanisms underlying phon
 
 ## Adjacent developmental neuroscience
 
-### [Impulsivity during adolescent development: Insights from a decade of ABCD study longitudinal analyses](https://www.sciencedirect.com/science/article/pii/S187892932600174X?dgcid=rss_sd_all)
-
-*Developmental Cognitive Neuroscience* · **0.70**
-
-`impulsivity` `adolescent development` `ABCD study` `longitudinal analyses` `neurocognitive development`
-
-Impulsivity during adolescent development: insights from a decade of ABCD study longitudinal analyses; large multi-site longitudinal cohort study of adolescent neurocognitive development; methodologically rigorous but focused on typical development rather than critical illness survivorship.
-
-### [Neurocognitive development and its relationship to brain structure and function: Findings from the ABCD study](https://www.sciencedirect.com/science/article/pii/S1878929326001751?dgcid=rss_sd_all)
-
-*Developmental Cognitive Neuroscience* · **0.70**
-
-`neurocognitive development` `brain structure` `function` `ABCD study` `longitudinal`
-
-Neurocognitive development and its relationship to brain structure and function: findings from the ABCD study; large longitudinal pediatric cohort with comprehensive assessment; methodologically strong but general developmental focus.
-
 ### [Asymptomatic congenital CMV infection: long-term cognitive outcome and brain imaging findings](https://www.sciencedirect.com/science/article/pii/S1090379826001194?dgcid=rss_sd_all)
 
-*Eur J Paediatric Neurology* · **0.65**
+*Eur J Paediatric Neurology* · **0.75**
 
-`congenital cytomegalovirus` `cognitive outcome` `brain imaging` `children` `longitudinal`
+`congenital CMV` `cognitive outcome` `brain imaging` `long-term`
 
-The study reports long-term cognitive outcome and brain imaging findings in asymptomatic congenital cytomegalovirus infection, a congenital condition with a cognitive phenotype; design details are not provided beyond the title.
+Reports long‑term cognitive outcomes and brain imaging findings in children with asymptomatic congenital CMV infection.
+
+### [Health, neurological development, and healthcare use at 5 years of age among children born very preterm: Results from the EPIPAGE-2 cohort.](https://pubmed.ncbi.nlm.nih.gov/43219172/)
+
+*Dev Med Child Neurol (PubMed)* · **0.70** · 2026-12-20
+
+`very preterm` `EPIPAGE-2` `neurodevelopment` `age 5` `cohort`
+
+EPIPAGE-2 cohort follow-up at age 5 of 2262 children born very preterm versus a term-born comparison group, using parental questionnaires and clinical examinations to describe neurodevelopment, health status, and healthcare use.
+
+<details><summary>Abstract snippet</summary>
+
+AIM: To describe the healthcare services used by children born very preterm (VPT), before 32 weeks' gestation, at age 5 years, by neurodevelopmental and health status, compared with children born at term. METHOD: We used data from parental questionnaires and clinical examinations at 5 years of chronological age from the EPIPAGE-2 (Etude Épidémiologique sur les Petits Âges Gestationnels 2) cohort, including all VPT births in 25 French regions in 2011 (n = 2262), and a term-born comparison group…
+
+</details>
 
 ---
